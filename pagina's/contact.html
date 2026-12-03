@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nacht van de Zonnepit: activiteiten, foto's en informatie.">
+  <title>Contact | Nacht van de Zonnepit</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="Naar de homepage"><span class="brand-mark">☼</span><span class="brand-name">NACHT VAN DE ZONNEPIT</span></a>
+  <button class="menu-toggle" aria-label="Menu openen" aria-expanded="false">☰</button>
+  <nav class="main-nav" aria-label="Hoofdnavigatie">
+    <a href="index.html" class="nav-link">home</a>
+    <a href="activiteiten.html" class="nav-link">activiteiten</a>
+    <a href="info.html" class="nav-link">info</a>
+    <a href="fotos.html" class="nav-link">foto's</a>
+    <a href="contact.html" class="nav-link">contact</a>
+  </nav>
+</header>
+<main>
+<section class="page-section contact-page">
+  <div class="contact-side"><h2>GET IN TOUCH<br>TODAY</h2>
+    <p><b>✉</b> contact@company.com</p><p><b>☎</b> (123) 123-3213</p>
+    <div class="moon">☾</div><small>Reach out to us</small><div class="socials">◎　f　♪　◎</div>
+  </div>
+  <div class="contact-main">
+    <div class="contact-tabs"><button class="tab-button active" data-tab="register">INSCHRIJVEN</button><button class="tab-button" data-tab="support">SUPPORT</button></div>
+    <form id="register" class="contact-form active-form">
+      <h1>Inschrijven</h1>
+      <label>Full name<input type="text" name="name" required></label>
+      <label>E-mail<input type="email" name="email" required></label>
+      <label>Hoog naam<input type="text" name="subject"></label>
+      <label>Vraag/titel<input type="text" name="title"></label>
+      <label>Aantal leden<input type="number" name="members" min="1" max="20"></label>
+      <button class="button submit-button" type="submit">Send</button>
+    </form>
+    <form id="support" class="contact-form">
+      <h1>Support</h1>
+      <label>Full name<input type="text" name="name" required></label>
+      <label>E-mail<input type="email" name="email" required></label>
+      <label>Probleem titel<input type="text" name="subject" required></label>
+      <label>Probleem omschrijving<textarea name="message" rows="5" required></textarea></label>
+      <button class="button submit-button" type="submit">Send</button>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="site-footer"><span>© 2026 Nacht van de Zonnepit</span><a href="#top" aria-label="Terug naar boven">☼</a></footer>
+<div class="notice" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>
