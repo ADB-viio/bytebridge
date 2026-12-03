@@ -1,4 +1,6 @@
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+@import url(
+    'https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap'
+    );
 :root{
     --purple:#43223d;--purple-dark:#35182f;--cream:#f5efdf;--ink:#452940;--line:#9c7d91
 }
